@@ -1,16 +1,6 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.1.0/mcp.schema.json",
   "mcpServers": {
-    "jefa":            { "type": "streamable-http", "url": "https://www.hirejefa.com/api/mcp" },
-    "jefa-clients":    { "type": "streamable-http", "url": "https://www.hirejefa.com/api/mcp/clients" },
-    "jefa-meta-ads":   { "type": "streamable-http", "url": "https://www.hirejefa.com/api/mcp/meta-ads" },
-    "jefa-google-ads": { "type": "streamable-http", "url": "https://www.hirejefa.com/api/mcp/google-ads" },
-    "jefa-ga4":        { "type": "streamable-http", "url": "https://www.hirejefa.com/api/mcp/ga4" },
-    "jefa-tiendanube": { "type": "streamable-http", "url": "https://www.hirejefa.com/api/mcp/tiendanube" },
-    "jefa-meetings":   { "type": "streamable-http", "url": "https://www.hirejefa.com/api/mcp/meetings" },
-    "jefa-tasks":      { "type": "streamable-http", "url": "https://www.hirejefa.com/api/mcp/tasks" },
-    "jefa-warehouse":  { "type": "streamable-http", "url": "https://www.hirejefa.com/api/mcp/warehouse" },
-    "jefa-drive":      { "type": "streamable-http", "url": "https://www.hirejefa.com/api/mcp/drive" },
-    "jefa-gmail":      { "type": "streamable-http", "url": "https://www.hirejefa.com/api/mcp/gmail" }
+    "jefa": { "type": "streamable-http", "url": "https://www.hirejefa.com/api/mcp" }
   }
 }
