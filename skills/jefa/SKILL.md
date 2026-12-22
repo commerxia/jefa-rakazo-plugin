@@ -4,7 +4,7 @@ description: How to use the JEFA connectors (the agency's context layer). Use wh
 ---
 JEFA is the agency's context layer. Every JEFA server signs in with the person's own JEFA account, so you only ever see the data of their agency.
 
-**One server, several tool families.** The `jefa` server holds every JEFA tool, so one "Sign in with JEFA" covers all of them. Tool names start with the family they belong to:
+**One server, several tool families.** The `jefa` server holds every JEFA tool, so one "Sign in with JEFA" covers all of them. Tools are named after their source (for example `meta_ads_insights`, `google_ads_query`, `ga4_report`, `list_meetings`, `jefa_tasks_list`, `jefa_sql`, `jefa_client_memory_get`); the families:
 - clients: the list of clients, their memory, goals and notes. Start here to resolve a client name to its id.
 - meta-ads, google-ads: campaigns, ad sets/groups, ads, spend, results, day by day, 13 months of history.
 - ga4: sessions, users, conversions, by day; stored dimensions are fast, free-form breakdowns call GA4 live.
