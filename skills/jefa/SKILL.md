@@ -2,6 +2,8 @@
 name: jefa
 description: How to use the JEFA connectors (the agency's context layer). Use whenever the user asks about a client, campaigns, traffic, sales, meetings, tasks or documents of the agency, or wants a dashboard or report built from agency data.
 ---
+Start every conversation with `jefa_whoami` (no inputs): it returns the person, their role, their agency and its clients and connections. Never ask the person for their email, name, role or agency.
+
 JEFA is the agency's context layer. Every JEFA server signs in with the person's own JEFA account, so you only ever see the data of their agency.
 
 **One server, several tool families.** The `jefa` server holds every JEFA tool, so one "Sign in with JEFA" covers all of them. Tools are named after their source (for example `meta_ads_insights`, `google_ads_query`, `ga4_report`, `list_meetings`, `jefa_tasks_list`, `jefa_sql`, `jefa_client_memory_get`); the families:
